@@ -1,0 +1,460 @@
+{
+  "bundles": [
+    {
+      "name": "default",
+      "assets": []
+    },
+    {
+      "name": "default-ui",
+      "assets": [
+        {
+          "alias": [
+            "default-ui/autoPlay_btn.json"
+          ],
+          "src": [
+            "default-ui/autoPlay_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/bet_btn.json"
+          ],
+          "src": [
+            "default-ui/bet_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/continue_btn.json"
+          ],
+          "src": [
+            "default-ui/continue_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/feature_lootCard.json"
+          ],
+          "src": [
+            "default-ui/feature_lootCard.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/feature_spinCounter.json"
+          ],
+          "src": [
+            "default-ui/feature_spinCounter.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/feature_totalWin.json"
+          ],
+          "src": [
+            "default-ui/feature_totalWin.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/highlight_splash.json"
+          ],
+          "src": [
+            "default-ui/highlight_splash.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/lootBox.json"
+          ],
+          "src": [
+            "default-ui/lootBox.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/paytable_btn.json"
+          ],
+          "src": [
+            "default-ui/paytable_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/spin_btn.json"
+          ],
+          "src": [
+            "default-ui/spin_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/store_btn.json"
+          ],
+          "src": [
+            "default-ui/store_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/sym_lootBox.json"
+          ],
+          "src": [
+            "default-ui/sym_lootBox.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/turbo_btn.json"
+          ],
+          "src": [
+            "default-ui/turbo_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/ui.atlas"
+          ],
+          "src": [
+            "default-ui/ui.webp.atlas",
+            "default-ui/ui.png.atlas"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/volume_btn.json"
+          ],
+          "src": [
+            "default-ui/volume_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "default-ui/x_btn.json"
+          ],
+          "src": [
+            "default-ui/x_btn.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "fonts",
+      "assets": [
+        {
+          "alias": [
+            "fonts/Anton-Regular.woff2"
+          ],
+          "src": [
+            "fonts/Anton-Regular.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fonts/OverusedGrotesk-VF.woff2"
+          ],
+          "src": [
+            "fonts/OverusedGrotesk-VF.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fonts/oswaldbold.ttf"
+          ],
+          "src": [
+            "fonts/oswaldbold.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true,
+              "family": "oswaldbold"
+            },
+            "family": "oswaldbold"
+          }
+        },
+        {
+          "alias": [
+            "fonts/overpassmedium.ttf"
+          ],
+          "src": [
+            "fonts/overpassmedium.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true,
+              "family": "overpassmedium"
+            },
+            "family": "overpassmedium"
+          }
+        }
+      ]
+    },
+    {
+      "name": "sounds-ui",
+      "assets": [
+        {
+          "alias": [
+            "sounds-ui/1_round_presentation.wav"
+          ],
+          "src": [
+            "sounds-ui/1_round_presentation.ogg",
+            "sounds-ui/1_round_presentation.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/2_round_presentation.wav"
+          ],
+          "src": [
+            "sounds-ui/2_round_presentation.ogg",
+            "sounds-ui/2_round_presentation.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/3_round_presentation.wav"
+          ],
+          "src": [
+            "sounds-ui/3_round_presentation.ogg",
+            "sounds-ui/3_round_presentation.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/chest_idle.wav"
+          ],
+          "src": [
+            "sounds-ui/chest_idle.ogg",
+            "sounds-ui/chest_idle.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/chest_open.wav"
+          ],
+          "src": [
+            "sounds-ui/chest_open.ogg",
+            "sounds-ui/chest_open.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/picking_top_3.wav"
+          ],
+          "src": [
+            "sounds-ui/picking_top_3.ogg",
+            "sounds-ui/picking_top_3.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/prize_bronze.wav"
+          ],
+          "src": [
+            "sounds-ui/prize_bronze.ogg",
+            "sounds-ui/prize_bronze.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/prize_empty.wav"
+          ],
+          "src": [
+            "sounds-ui/prize_empty.ogg",
+            "sounds-ui/prize_empty.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/prize_gold.wav"
+          ],
+          "src": [
+            "sounds-ui/prize_gold.ogg",
+            "sounds-ui/prize_gold.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/prize_silver.wav"
+          ],
+          "src": [
+            "sounds-ui/prize_silver.ogg",
+            "sounds-ui/prize_silver.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/round_generator.wav"
+          ],
+          "src": [
+            "sounds-ui/round_generator.ogg",
+            "sounds-ui/round_generator.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds-ui/shuffle_deck.wav"
+          ],
+          "src": [
+            "sounds-ui/shuffle_deck.ogg",
+            "sounds-ui/shuffle_deck.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

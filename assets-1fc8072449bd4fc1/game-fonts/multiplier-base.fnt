@@ -1,0 +1,27 @@
+info face="multiplier-base" size=50 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=1,1,1,1 spacing=1,1
+common lineHeight=50 base=38 scaleW=149 scaleH=133 pages=1 packed=0
+page id=0 file="multiplier-base.png"
+chars count=12
+char id=32 x=0 y=0 width=0 height=0 xoffset=0 yoffset=0 xadvance=14 page=0 chnl=15
+char id=48 x=46 y=90 width=34 height=43 xoffset=7 yoffset=4 xadvance=50 page=0 chnl=15
+char id=49 x=116 y=0 width=33 height=44 xoffset=8 yoffset=3 xadvance=50 page=0 chnl=15
+char id=50 x=46 y=0 width=34 height=44 xoffset=7 yoffset=3 xadvance=50 page=0 chnl=15
+char id=51 x=46 y=45 width=34 height=44 xoffset=7 yoffset=3 xadvance=50 page=0 chnl=15
+char id=52 x=0 y=44 width=43 height=44 xoffset=2 yoffset=3 xadvance=50 page=0 chnl=15
+char id=53 x=81 y=0 width=34 height=43 xoffset=7 yoffset=4 xadvance=50 page=0 chnl=15
+char id=54 x=116 y=90 width=33 height=43 xoffset=8 yoffset=4 xadvance=50 page=0 chnl=15
+char id=55 x=116 y=45 width=33 height=44 xoffset=8 yoffset=3 xadvance=50 page=0 chnl=15
+char id=56 x=81 y=44 width=34 height=43 xoffset=7 yoffset=4 xadvance=50 page=0 chnl=15
+char id=57 x=0 y=89 width=35 height=44 xoffset=7 yoffset=3 xadvance=50 page=0 chnl=15
+char id=120 x=0 y=0 width=45 height=43 xoffset=1 yoffset=4 xadvance=50 page=0 chnl=15
+kernings count=10
+kerning first=120 second=49 amount=-15
+kerning first=120 second=50 amount=-14
+kerning first=120 second=51 amount=-14
+kerning first=120 second=52 amount=-10
+kerning first=120 second=53 amount=-14
+kerning first=120 second=54 amount=-15
+kerning first=120 second=55 amount=-15
+kerning first=120 second=56 amount=-14
+kerning first=120 second=57 amount=-14
+kerning first=49 second=48 amount=-19

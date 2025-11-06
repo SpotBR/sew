@@ -1,0 +1,255 @@
+ui.png
+size:2039,2032
+filter:Linear,Linear
+Autoplay--off
+bounds:1317,1988,44,44
+Autoplay--stop
+bounds:152,2008,24,24
+FX/Burst_2
+bounds:0,1432,182,172
+offsets:14,19,210,210
+FX/Glow
+bounds:830,1004,300,300
+offsets:43,43,386,386
+FX/Nebula
+bounds:1642,1656,135,135
+FX/background_tint
+bounds:1366,1232,256,256
+FX/burstthing
+bounds:1132,830,400,400
+FX/chestglow
+bounds:1709,1982,194,50
+FX/fx-cloud01
+bounds:1499,1661,141,134
+offsets:1,0,143,135
+FX/fx-cloud02
+bounds:1906,1715,130,121
+offsets:1,1,131,123
+FX/fx-cloud05
+bounds:660,1729,104,111
+offsets:1,1,106,112
+FX/lightray_1
+bounds:224,1741,320,103
+FX/lightrays_2
+bounds:1624,1104,279,291
+offsets:9,10,288,302
+FX/lockglow
+bounds:1617,1797,116,99
+offsets:2,0,118,100
+FX/sprite_star
+bounds:1905,1968,64,64
+Loot Box/Back
+bounds:458,502,500,500
+Loot Box/bronze_1
+bounds:960,328,500,500
+Loot Box/bronze_2
+bounds:1462,158,500,500
+Loot Box/bronze_3
+bounds:0,0,500,500
+Loot Box/chest_1/Bottom_1
+bounds:150,1606,283,133
+offsets:112,141,499,499
+Loot Box/chest_1/bottom_front
+bounds:274,1933,283,59
+offsets:112,204,499,499
+Loot Box/chest_1/feet
+bounds:0,1948,272,58
+offsets:119,124,499,499
+Loot Box/chest_1/lid_closed_front
+bounds:559,1930,281,62
+offsets:114,245,499,499
+Loot Box/chest_1/lid_closed_top
+bounds:957,1993,267,39
+offsets:119,282,499,499
+Loot Box/chest_2/Bottom_1
+bounds:1343,1490,289,169
+offsets:110,105,499,499
+Loot Box/chest_2/bottom_front
+bounds:268,1846,283,85
+offsets:112,178,499,499
+Loot Box/chest_2/lid_closed_front
+bounds:1257,1908,283,76
+offsets:112,245,499,499
+Loot Box/chest_2/lid_closed_top
+bounds:419,1994,267,38
+offsets:119,292,499,499
+Loot Box/chest_2/lid_open_inside
+bounds:891,1704,235,117
+offsets:159,258,499,499
+Loot Box/chest_3/Bottom_1
+bounds:184,1406,283,179
+offsets:112,95,499,499
+Loot Box/chest_3/bottom_front
+bounds:955,1919,300,68
+offsets:105,195,499,499
+Loot Box/chest_3/feet
+bounds:435,1587,322,140
+offsets:95,88,499,499
+Loot Box/chest_3/lid_closed_front
+bounds:553,1842,283,86
+offsets:112,245,499,499
+Loot Box/chest_3/lid_closed_top
+bounds:688,1994,267,38
+offsets:119,303,499,499
+Loot Box/chest_3/lock
+bounds:1041,1823,80,94
+offsets:168,172,499,499
+Loot Box/loot_card_frame
+bounds:469,1369,216,216
+offsets:2,2,220,220
+Loot Box/loot_card_frame_back
+bounds:687,1336,218,218
+offsets:1,1,220,220
+Loot Box/star_bronze
+bounds:766,1708,123,123
+offsets:17,17,155,156
+Loot Box/star_gold
+bounds:0,1610,148,138
+offsets:7,6,162,151
+Loot Box/star_silver
+bounds:1842,1568,153,145
+offsets:10,14,174,175
+bonus--1
+bounds:842,1928,111,64
+offsets:2,19,116,116
+bonus--10
+bounds:1735,1793,102,99
+offsets:6,7,116,116
+bonus--11
+bounds:115,1750,107,104
+offsets:5,4,116,116
+bonus--12
+bounds:546,1733,112,107
+offsets:2,4,116,116
+bonus--2
+bounds:1929,1838,110,90
+offsets:3,13,116,116
+bonus--3
+bounds:1739,1894,101,86
+offsets:6,13,116,116
+bonus--4
+bounds:838,1833,103,93
+offsets:6,12,116,116
+feature--close-btn
+bounds:381,1996,36,36
+hightlight-reels--1
+bounds:180,1856,86,90
+offsets:16,11,116,116
+hightlight-reels--2
+bounds:943,1824,96,93
+offsets:12,8,116,116
+hightlight-reels--3
+bounds:1505,1808,110,96
+offsets:3,5,116,116
+loot--1
+bounds:1641,1898,96,82
+offsets:15,12,116,116
+loot--2
+bounds:1842,1880,85,86
+offsets:17,11,116,116
+loot--3
+bounds:1123,1823,106,94
+offsets:6,11,116,116
+menu-close
+bounds:344,1997,35,35
+menu-hamburger
+bounds:274,2000,36,32
+quickspin--off
+bounds:1390,1987,33,45
+quickspin--on
+bounds:1363,1988,25,44
+small-round-btn-back--active
+bounds:0,1858,88,88
+small-round-btn-back--inactive
+bounds:90,1858,88,88
+sound--off
+bounds:1226,1989,43,43
+offsets:0,2,44,47
+sound--on
+bounds:1271,1989,44,43
+offsets:0,2,44,47
+store_btn/Store-btn-back
+bounds:1049,1534,200,150
+offsets:5,5,210,160
+store_btn/store-btn--border
+bounds:759,1556,196,146
+store_btn/store-btn--circle
+bounds:312,2000,30,32
+offsets:1,0,32,32
+store_btn/store-btn--dollar
+bounds:1839,1764,65,114
+offsets:1,1,67,115
+store_btn/store-btn--feature-back
+bounds:1316,1679,181,130
+offsets:9,15,200,160
+store_btn/store-btn--social
+bounds:1971,1930,65,102
+offsets:1,1,67,115
+ui_export-assets/HL_circle_base
+bounds:1534,660,442,442
+offsets:24,24,490,490
+ui_export-assets/HL_circle_stroke
+bounds:0,631,456,456
+offsets:17,17,490,490
+ui_export-assets/HL_circle_stroke_quarter
+bounds:1135,1260,229,228
+offsets:244,245,490,490
+ui_export-assets/HL_circle_stroke_spin
+bounds:0,1176,362,228
+offsets:111,245,490,490
+ui_export-assets/bet-minus
+bounds:1425,1986,46,46
+offsets:7,7,60,60
+ui_export-assets/bet-plus
+bounds:1473,1986,46,46
+offsets:7,7,60,60
+ui_export-assets/continue-btn-back
+bounds:1231,1811,272,95
+offsets:3,3,278,102
+ui_export-assets/feature--total-win_big
+bounds:364,1089,464,245
+offsets:10,8,484,258
+ui_export-assets/highlight-top3--1
+bounds:1779,1599,61,163
+ui_export-assets/highlight-top3--2
+bounds:957,1538,90,164
+ui_export-assets/highlight-top3--3
+bounds:1251,1512,90,165
+ui_export-assets/highlight-top3-back
+bounds:1128,1686,186,123
+offsets:1,1,188,125
+ui_export-assets/placeholders/continue-btn-txt
+bounds:1521,1986,186,46
+offsets:46,28,278,102
+ui_export-assets/placeholders/ph_totalWinAmount
+bounds:178,2008,94,24
+ui_export-assets/placeholders/ph_totalWinFeatureText
+bounds:0,2011,150,21
+ui_export-assets/spin--default--arrows
+bounds:0,1756,113,100
+ui_export-assets/spin--default--back
+bounds:1634,1397,200,200
+ui_export-assets/spin--fast-play
+bounds:1542,1906,97,78
+offsets:1,1,100,80
+ui_export-assets/spin--feature-selected--back--glow
+bounds:907,1306,226,226
+offsets:21,21,268,268
+
+ui_2.png
+size:2006,1002
+filter:Linear,Linear
+Loot Box/empty
+bounds:0,502,500,500
+Loot Box/gold_1
+bounds:0,0,500,500
+Loot Box/gold_2
+bounds:502,502,500,500
+Loot Box/gold_3
+bounds:502,0,500,500
+Loot Box/silver_1
+bounds:1004,502,500,500
+Loot Box/silver_2
+bounds:1004,0,500,500
+Loot Box/silver_3
+bounds:1506,502,500,500

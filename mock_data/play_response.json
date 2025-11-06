@@ -1,0 +1,64 @@
+{
+  "roundId": "mock-round-1",
+  "balance": 9999,
+  "wager": {
+    "bet": 1,
+    "win": 0,
+    "action": "main",
+    "complete": true,
+    "asyncWin": false,
+    "state": {},
+    "data": [
+      {
+        "state": "basegame",
+        "moneyWon": 0,
+        "accumulatedWin": 0,
+        "totAccumulatedWin": 0,
+        "isFSTrigger": false,
+        "hotZones": [],
+        "reels": [
+          [5, 5, 7, 5],
+          [6, 6, 6, 2, 6],
+          [5, 3, 3, 1],
+          [6, 5, 5, 6, 6],
+          [6, 8, 8, 6]
+        ],
+        "payWaysWins": [],
+        "paylineWins": [],
+        "scatterMeterWins": [],
+        "stops": [
+          {
+            "reelIndex": 0,
+            "stopIndex": 12,
+            "stopId": 1200,
+            "stopSymbols": [5, 5, 7, 5]
+          },
+          {
+            "reelIndex": 1,
+            "stopIndex": 34,
+            "stopId": 3400,
+            "stopSymbols": [6, 6, 6, 2, 6]
+          },
+          {
+            "reelIndex": 2,
+            "stopIndex": 18,
+            "stopId": 1800,
+            "stopSymbols": [5, 3, 3, 1]
+          },
+          {
+            "reelIndex": 3,
+            "stopIndex": 27,
+            "stopId": 2700,
+            "stopSymbols": [6, 5, 5, 6, 6]
+          },
+          {
+            "reelIndex": 4,
+            "stopIndex": 9,
+            "stopId": 900,
+            "stopSymbols": [6, 8, 8, 6]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2069 @@
+{
+  "bundles": [
+    {
+      "name": "default",
+      "assets": [
+        {
+          "alias": [
+            "custom-cheats/maxwin.json"
+          ],
+          "src": [
+            "custom-cheats/maxwin.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "custom-cheats/maxwinBasegame.json"
+          ],
+          "src": [
+            "custom-cheats/maxwinBasegame.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/bg/translation.json"
+          ],
+          "src": [
+            "locales/bg/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/bn/translation.json"
+          ],
+          "src": [
+            "locales/bn/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/cs/translation.json"
+          ],
+          "src": [
+            "locales/cs/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/da/translation.json"
+          ],
+          "src": [
+            "locales/da/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/de/translation.json"
+          ],
+          "src": [
+            "locales/de/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/el/translation.json"
+          ],
+          "src": [
+            "locales/el/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/en/translation.json"
+          ],
+          "src": [
+            "locales/en/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/en-SG/translation.json"
+          ],
+          "src": [
+            "locales/en-SG/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/es/translation.json"
+          ],
+          "src": [
+            "locales/es/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/et/translation.json"
+          ],
+          "src": [
+            "locales/et/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/fi/translation.json"
+          ],
+          "src": [
+            "locales/fi/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/fr/translation.json"
+          ],
+          "src": [
+            "locales/fr/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/hi/translation.json"
+          ],
+          "src": [
+            "locales/hi/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/hr/translation.json"
+          ],
+          "src": [
+            "locales/hr/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/hu/translation.json"
+          ],
+          "src": [
+            "locales/hu/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/id/translation.json"
+          ],
+          "src": [
+            "locales/id/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/it/translation.json"
+          ],
+          "src": [
+            "locales/it/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/ja/translation.json"
+          ],
+          "src": [
+            "locales/ja/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/ka/translation.json"
+          ],
+          "src": [
+            "locales/ka/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/km/translation.json"
+          ],
+          "src": [
+            "locales/km/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/ko/translation.json"
+          ],
+          "src": [
+            "locales/ko/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/lt/translation.json"
+          ],
+          "src": [
+            "locales/lt/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/lv/translation.json"
+          ],
+          "src": [
+            "locales/lv/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/ms/translation.json"
+          ],
+          "src": [
+            "locales/ms/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/nl/translation.json"
+          ],
+          "src": [
+            "locales/nl/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/no/translation.json"
+          ],
+          "src": [
+            "locales/no/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/pl/translation.json"
+          ],
+          "src": [
+            "locales/pl/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/pt/translation.json"
+          ],
+          "src": [
+            "locales/pt/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/pt-BR/translation.json"
+          ],
+          "src": [
+            "locales/pt-BR/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/ro/translation.json"
+          ],
+          "src": [
+            "locales/ro/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/ru/translation.json"
+          ],
+          "src": [
+            "locales/ru/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/sk/translation.json"
+          ],
+          "src": [
+            "locales/sk/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/sv/translation.json"
+          ],
+          "src": [
+            "locales/sv/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/th/translation.json"
+          ],
+          "src": [
+            "locales/th/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/tr/translation.json"
+          ],
+          "src": [
+            "locales/tr/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/ua/translation.json"
+          ],
+          "src": [
+            "locales/ua/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/uk/translation.json"
+          ],
+          "src": [
+            "locales/uk/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/vi/translation.json"
+          ],
+          "src": [
+            "locales/vi/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/zh/translation.json"
+          ],
+          "src": [
+            "locales/zh/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "locales/zh-Hant/translation.json"
+          ],
+          "src": [
+            "locales/zh-Hant/translation.json"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/C1.png"
+          ],
+          "src": [
+            "paytable/C1.webp",
+            "paytable/C1.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/C2.png"
+          ],
+          "src": [
+            "paytable/C2.webp",
+            "paytable/C2.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/C3.png"
+          ],
+          "src": [
+            "paytable/C3.webp",
+            "paytable/C3.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/C4.png"
+          ],
+          "src": [
+            "paytable/C4.webp",
+            "paytable/C4.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/C5.png"
+          ],
+          "src": [
+            "paytable/C5.webp",
+            "paytable/C5.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/C6.png"
+          ],
+          "src": [
+            "paytable/C6.webp",
+            "paytable/C6.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/H1.png"
+          ],
+          "src": [
+            "paytable/H1.webp",
+            "paytable/H1.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/H2.png"
+          ],
+          "src": [
+            "paytable/H2.webp",
+            "paytable/H2.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/H3.png"
+          ],
+          "src": [
+            "paytable/H3.webp",
+            "paytable/H3.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/H4.png"
+          ],
+          "src": [
+            "paytable/H4.webp",
+            "paytable/H4.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/L1.png"
+          ],
+          "src": [
+            "paytable/L1.webp",
+            "paytable/L1.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/L2.png"
+          ],
+          "src": [
+            "paytable/L2.webp",
+            "paytable/L2.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/L3.png"
+          ],
+          "src": [
+            "paytable/L3.webp",
+            "paytable/L3.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/L4.png"
+          ],
+          "src": [
+            "paytable/L4.webp",
+            "paytable/L4.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/W.png"
+          ],
+          "src": [
+            "paytable/W.webp",
+            "paytable/W.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/bonus.png"
+          ],
+          "src": [
+            "paytable/bonus.webp",
+            "paytable/bonus.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/hot_zones.png"
+          ],
+          "src": [
+            "paytable/hot_zones.webp",
+            "paytable/hot_zones.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/superbonus.png"
+          ],
+          "src": [
+            "paytable/superbonus.webp",
+            "paytable/superbonus.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        },
+        {
+          "alias": [
+            "paytable/ways_explain.png"
+          ],
+          "src": [
+            "paytable/ways_explain.webp",
+            "paytable/ways_explain.png"
+          ],
+          "data": {
+            "tags": {}
+          }
+        }
+      ]
+    },
+    {
+      "name": "assets",
+      "assets": [
+        {
+          "alias": [
+            "assets/background.json"
+          ],
+          "src": [
+            "assets/background.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/fsCounter.json"
+          ],
+          "src": [
+            "assets/fsCounter.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/globalMultiplier.json"
+          ],
+          "src": [
+            "assets/globalMultiplier.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/hotReel.json"
+          ],
+          "src": [
+            "assets/hotReel.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/hotZone.json"
+          ],
+          "src": [
+            "assets/hotZone.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/hotZoneBaseGame.json"
+          ],
+          "src": [
+            "assets/hotZoneBaseGame.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/hotZoneMultiplier.json"
+          ],
+          "src": [
+            "assets/hotZoneMultiplier.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/hotZone_texture.json"
+          ],
+          "src": [
+            "assets/hotZone_texture.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/introSplash.json"
+          ],
+          "src": [
+            "assets/introSplash.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/layouts.json"
+          ],
+          "src": [
+            "assets/layouts.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/main.atlas"
+          ],
+          "src": [
+            "assets/main.webp.atlas",
+            "assets/main.png.atlas"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/reel_back.json"
+          ],
+          "src": [
+            "assets/reel_back.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/reels.json"
+          ],
+          "src": [
+            "assets/reels.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/splashBonus.json"
+          ],
+          "src": [
+            "assets/splashBonus.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symBonus.json"
+          ],
+          "src": [
+            "assets/symBonus.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symCoin.json"
+          ],
+          "src": [
+            "assets/symCoin.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symCollector.json"
+          ],
+          "src": [
+            "assets/symCollector.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symDoubler.json"
+          ],
+          "src": [
+            "assets/symDoubler.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symHigh.json"
+          ],
+          "src": [
+            "assets/symHigh.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symLow.json"
+          ],
+          "src": [
+            "assets/symLow.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symPatcher.json"
+          ],
+          "src": [
+            "assets/symPatcher.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symTosser.json"
+          ],
+          "src": [
+            "assets/symTosser.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symW.json"
+          ],
+          "src": [
+            "assets/symW.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/symbolUpgrade.json"
+          ],
+          "src": [
+            "assets/symbolUpgrade.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "assets/winCounters.json"
+          ],
+          "src": [
+            "assets/winCounters.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "game-fonts",
+      "assets": [
+        {
+          "alias": [
+            "game-fonts/multiplier-base.fnt"
+          ],
+          "src": [
+            "game-fonts/multiplier-base.fnt"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/multiplier-base.png"
+          ],
+          "src": [
+            "game-fonts/multiplier-base.webp",
+            "game-fonts/multiplier-base.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/multiplier_num_1.fnt"
+          ],
+          "src": [
+            "game-fonts/multiplier_num_1.fnt"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/multiplier_num_1.png"
+          ],
+          "src": [
+            "game-fonts/multiplier_num_1.webp",
+            "game-fonts/multiplier_num_1.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/multiplier_num_2.fnt"
+          ],
+          "src": [
+            "game-fonts/multiplier_num_2.fnt"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/multiplier_num_2.png"
+          ],
+          "src": [
+            "game-fonts/multiplier_num_2.webp",
+            "game-fonts/multiplier_num_2.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/multiplier_num_3.fnt"
+          ],
+          "src": [
+            "game-fonts/multiplier_num_3.fnt"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/multiplier_num_3.png"
+          ],
+          "src": [
+            "game-fonts/multiplier_num_3.webp",
+            "game-fonts/multiplier_num_3.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/win_num.fnt"
+          ],
+          "src": [
+            "game-fonts/win_num.fnt"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "game-fonts/win_num.png"
+          ],
+          "src": [
+            "game-fonts/win_num.webp",
+            "game-fonts/win_num.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "particles",
+      "assets": [
+        {
+          "alias": [
+            "particles/SwollFX.json"
+          ],
+          "src": [
+            "particles/SwollFX.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "particles/particles"
+          ],
+          "src": [
+            "particles/particles.webp.json",
+            "particles/particles.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "preloader-spine",
+      "assets": [
+        {
+          "alias": [
+            "preloader-spine/loaderImageFront.json"
+          ],
+          "src": [
+            "preloader-spine/loaderImageFront.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "preloader-spine/loaderProgress.json"
+          ],
+          "src": [
+            "preloader-spine/loaderProgress.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "preloader-spine/preloader.atlas"
+          ],
+          "src": [
+            "preloader-spine/preloader.webp.atlas",
+            "preloader-spine/preloader.png.atlas"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "sounds",
+      "assets": [
+        {
+          "alias": [
+            "sounds/Basegame_atmosphere.wav"
+          ],
+          "src": [
+            "sounds/Basegame_atmosphere.ogg",
+            "sounds/Basegame_atmosphere.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Bigwin_lvl1.wav"
+          ],
+          "src": [
+            "sounds/Bigwin_lvl1.ogg",
+            "sounds/Bigwin_lvl1.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Bigwin_lvl2.wav"
+          ],
+          "src": [
+            "sounds/Bigwin_lvl2.ogg",
+            "sounds/Bigwin_lvl2.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Bigwin_lvl3.wav"
+          ],
+          "src": [
+            "sounds/Bigwin_lvl3.ogg",
+            "sounds/Bigwin_lvl3.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Bigwin_lvl4.wav"
+          ],
+          "src": [
+            "sounds/Bigwin_lvl4.ogg",
+            "sounds/Bigwin_lvl4.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Collector_activation_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Collector_activation_rebalanced.ogg",
+            "sounds/Collector_activation_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Collector_grabs_multipliers_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Collector_grabs_multipliers_rebalanced.ogg",
+            "sounds/Collector_grabs_multipliers_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Doubler_activation_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Doubler_activation_rebalanced.ogg",
+            "sounds/Doubler_activation_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Feature_land_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Feature_land_rebalanced.ogg",
+            "sounds/Feature_land_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Firestarter_activation_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Firestarter_activation_rebalanced.ogg",
+            "sounds/Firestarter_activation_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Firestarter_presentation_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Firestarter_presentation_rebalanced.ogg",
+            "sounds/Firestarter_presentation_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Freespin_atmosphere.wav"
+          ],
+          "src": [
+            "sounds/Freespin_atmosphere.ogg",
+            "sounds/Freespin_atmosphere.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Freespin_intro.wav"
+          ],
+          "src": [
+            "sounds/Freespin_intro.ogg",
+            "sounds/Freespin_intro.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Freespin_outro.wav"
+          ],
+          "src": [
+            "sounds/Freespin_outro.ogg",
+            "sounds/Freespin_outro.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Freespin_scatter_land.wav"
+          ],
+          "src": [
+            "sounds/Freespin_scatter_land.ogg",
+            "sounds/Freespin_scatter_land.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Hot_zone_activation.wav"
+          ],
+          "src": [
+            "sounds/Hot_zone_activation.ogg",
+            "sounds/Hot_zone_activation.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Hot_zone_show_multiplier.wav"
+          ],
+          "src": [
+            "sounds/Hot_zone_show_multiplier.ogg",
+            "sounds/Hot_zone_show_multiplier.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Hot_zone_transform_symbol_to_wild.wav"
+          ],
+          "src": [
+            "sounds/Hot_zone_transform_symbol_to_wild.ogg",
+            "sounds/Hot_zone_transform_symbol_to_wild.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Jar_break_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Jar_break_rebalanced.ogg",
+            "sounds/Jar_break_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Knife_chop_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Knife_chop_rebalanced.ogg",
+            "sounds/Knife_chop_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Knife_moves_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Knife_moves_rebalanced.ogg",
+            "sounds/Knife_moves_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Medium_win_new.wav"
+          ],
+          "src": [
+            "sounds/Medium_win_new.ogg",
+            "sounds/Medium_win_new.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Multiplier_counter_loop_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Multiplier_counter_loop_rebalanced.ogg",
+            "sounds/Multiplier_counter_loop_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Multiplier_update_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Multiplier_update_rebalanced.ogg",
+            "sounds/Multiplier_update_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Multiplier_update_skinpatch.wav"
+          ],
+          "src": [
+            "sounds/Multiplier_update_skinpatch.ogg",
+            "sounds/Multiplier_update_skinpatch.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Music_basegame.wav"
+          ],
+          "src": [
+            "sounds/Music_basegame.ogg",
+            "sounds/Music_basegame.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Music_freespin_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Music_freespin_rebalanced.ogg",
+            "sounds/Music_freespin_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Music_splash.wav"
+          ],
+          "src": [
+            "sounds/Music_splash.ogg",
+            "sounds/Music_splash.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Red_square_dissolves.wav"
+          ],
+          "src": [
+            "sounds/Red_square_dissolves.ogg",
+            "sounds/Red_square_dissolves.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_anticipation_end.wav"
+          ],
+          "src": [
+            "sounds/Reel_anticipation_end.ogg",
+            "sounds/Reel_anticipation_end.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_anticipation_loop.wav"
+          ],
+          "src": [
+            "sounds/Reel_anticipation_loop.ogg",
+            "sounds/Reel_anticipation_loop.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_anticipation_start.wav"
+          ],
+          "src": [
+            "sounds/Reel_anticipation_start.ogg",
+            "sounds/Reel_anticipation_start.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_stop_01.wav"
+          ],
+          "src": [
+            "sounds/Reel_stop_01.ogg",
+            "sounds/Reel_stop_01.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_stop_02.wav"
+          ],
+          "src": [
+            "sounds/Reel_stop_02.ogg",
+            "sounds/Reel_stop_02.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_stop_03.wav"
+          ],
+          "src": [
+            "sounds/Reel_stop_03.ogg",
+            "sounds/Reel_stop_03.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_stop_04.wav"
+          ],
+          "src": [
+            "sounds/Reel_stop_04.ogg",
+            "sounds/Reel_stop_04.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reel_stop_05.wav"
+          ],
+          "src": [
+            "sounds/Reel_stop_05.ogg",
+            "sounds/Reel_stop_05.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reels_spinning.wav"
+          ],
+          "src": [
+            "sounds/Reels_spinning.ogg",
+            "sounds/Reels_spinning.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Reels_start_spinning.wav"
+          ],
+          "src": [
+            "sounds/Reels_start_spinning.ogg",
+            "sounds/Reels_start_spinning.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Scatter_symbol_land_01.wav"
+          ],
+          "src": [
+            "sounds/Scatter_symbol_land_01.ogg",
+            "sounds/Scatter_symbol_land_01.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Scatter_symbol_land_02.wav"
+          ],
+          "src": [
+            "sounds/Scatter_symbol_land_02.ogg",
+            "sounds/Scatter_symbol_land_02.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Scatter_symbol_land_03.wav"
+          ],
+          "src": [
+            "sounds/Scatter_symbol_land_03.ogg",
+            "sounds/Scatter_symbol_land_03.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Scatter_symbol_land_04.wav"
+          ],
+          "src": [
+            "sounds/Scatter_symbol_land_04.ogg",
+            "sounds/Scatter_symbol_land_04.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Sewing_machine.wav"
+          ],
+          "src": [
+            "sounds/Sewing_machine.ogg",
+            "sounds/Sewing_machine.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Skin_patch_activation_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Skin_patch_activation_rebalanced.ogg",
+            "sounds/Skin_patch_activation_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Small_win_new.wav"
+          ],
+          "src": [
+            "sounds/Small_win_new.ogg",
+            "sounds/Small_win_new.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Tosser_activation_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Tosser_activation_rebalanced.ogg",
+            "sounds/Tosser_activation_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Tosser_throw_jar_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Tosser_throw_jar_rebalanced.ogg",
+            "sounds/Tosser_throw_jar_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Upgrade_panel_up_rebalanced.wav"
+          ],
+          "src": [
+            "sounds/Upgrade_panel_up_rebalanced.ogg",
+            "sounds/Upgrade_panel_up_rebalanced.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Win_number_counter.wav"
+          ],
+          "src": [
+            "sounds/Win_number_counter.ogg",
+            "sounds/Win_number_counter.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "sounds/Win_symbol_highlight.wav"
+          ],
+          "src": [
+            "sounds/Win_symbol_highlight.ogg",
+            "sounds/Win_symbol_highlight.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "textStyles",
+      "assets": [
+        {
+          "alias": [
+            "textStyles/Jacquard12-Regular.ttf"
+          ],
+          "src": [
+            "textStyles/Jacquard12-Regular.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true,
+              "family": "Jacquard12-Regular"
+            },
+            "family": "Jacquard12-Regular"
+          }
+        },
+        {
+          "alias": [
+            "textStyles/Jacquard24-Regular.ttf"
+          ],
+          "src": [
+            "textStyles/Jacquard24-Regular.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true,
+              "family": "Jacquard24-Regular"
+            },
+            "family": "Jacquard24-Regular"
+          }
+        },
+        {
+          "alias": [
+            "textStyles/JimNightshade-Regular.ttf"
+          ],
+          "src": [
+            "textStyles/JimNightshade-Regular.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true,
+              "family": "JimNightshade-Regular"
+            },
+            "family": "JimNightshade-Regular"
+          }
+        },
+        {
+          "alias": [
+            "textStyles/Teko-Light.ttf"
+          ],
+          "src": [
+            "textStyles/Teko-Light.woff2"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true,
+              "family": "Teko-Light"
+            },
+            "family": "Teko-Light"
+          }
+        },
+        {
+          "alias": [
+            "textStyles/txt_style.json"
+          ],
+          "src": [
+            "textStyles/txt_style.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "wf": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "web",
+      "assets": [
+        {
+          "alias": [
+            "web/store/booster-101.png"
+          ],
+          "src": [
+            "web/store/booster-101.webp",
+            "web/store/booster-101.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
